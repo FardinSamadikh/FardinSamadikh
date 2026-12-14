@@ -11,4 +11,4 @@ I’m a biomedical engineering PhD student at the University of Southern Califor
 
 ## Metabolic and Functional Imaging
 
-- **Regional QSM measurements.** I extract tissue susceptibility measurements from quantitative susceptibility maps (QSM) and report how much of each atlas region has usable data. [Regional feature extraction code](https://github.com/FardinSamadikh/qsm-regional-features/blob/main/regional.py)
+- **From multi-echo MRI to regional QSM feature tables.** The example starts with a five-echo gradient-echo MRI scan and supplied susceptibility maps. It fits R₂* from the magnitude images, generates cortical and deep gray matter masks, and writes a CSV with mean and median susceptibility, usable voxel counts, and coverage for each region. [Run the full QSM workflow](https://github.com/FardinSamadikh/qsm-regional-features#run-the-acquired-scan-in-one-command) · [Example deep gray matter table (CSV)](https://github.com/FardinSamadikh/qsm-regional-features/blob/main/walkthrough/scanner-network/regions/anatomical-regions.csv)
