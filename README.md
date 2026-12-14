@@ -11,10 +11,22 @@ I’m a biomedical engineering PhD student at the University of Southern Califor
 
 ## Metabolic and Functional Imaging
 
-- **Cerebral perfusion and connectivity.** I used arterial spin labeling to estimate cerebral blood flow in mild cognitive impairment. In a separate study, our team examined resting-state functional connectivity in normal aging, mild cognitive impairment, and Alzheimer’s disease. [ASL perfusion paper](https://doi.org/10.18502/fbt.v6i3.1694) · [Functional connectivity paper](https://doi.org/10.1002/jmri.28469)
-- **Tissue susceptibility.** My quantitative susceptibility mapping (QSM) workflow extracts regional MRI features and includes examples of separating paramagnetic and diamagnetic contributions. [QSM, decomposition, and regional features](https://github.com/FardinSamadikh/qsm-regional-features)
+- **Tissue susceptibility.** My quantitative susceptibility mapping (QSM) workflow extracts regional MRI features and includes examples of separating paramagnetic and diamagnetic contributions. [QSM code and regional features](https://github.com/FardinSamadikh/qsm-regional-features)
+
+<details>
+<summary>ASL perfusion and resting-state connectivity · No public code yet</summary>
+
+I used arterial spin labeling to estimate cerebral blood flow in mild cognitive impairment. In a separate study, our team examined resting-state functional connectivity in normal aging, mild cognitive impairment, and Alzheimer’s disease. [ASL perfusion paper](https://doi.org/10.18502/fbt.v6i3.1694) · [Functional connectivity paper](https://doi.org/10.1002/jmri.28469)
+
+</details>
 
 ## Deep Learning in MRI
 
-- **PVS segmentation and MRI-to-PET synthesis.** At USC, I develop unsupervised and model-based methods to segment perivascular spaces. In earlier work, I paired FreeSurfer and FSL preprocessing with 3D convolutional networks and generative adversarial networks in PyTorch to synthesize PET images from multi-site MRI. [Research experience (PDF)](https://fardinsamadikh.github.io/assets/resume/Fardin_Samadi_Khoshe_Mehr_Industry_Resume.pdf)
-- **Susceptibility source separation.** This worked example applies the published χ-sepnet-R2* model to acquired multi-echo gradient-echo MRI and shows the resulting susceptibility maps. [View the model walkthrough and images](https://github.com/FardinSamadikh/qsm-regional-features/blob/main/walkthrough/scanner-network/README.md)
+- **Susceptibility source separation.** This worked example applies the published χ-sepnet-R2* model to acquired multi-echo gradient-echo MRI and shows the resulting susceptibility maps. [Inference code](https://github.com/FardinSamadikh/qsm-regional-features/blob/main/walkthrough/scanner-network/run.py) · [Walkthrough and images](https://github.com/FardinSamadikh/qsm-regional-features/blob/main/walkthrough/scanner-network/README.md)
+
+<details>
+<summary>PVS segmentation and MRI-to-PET synthesis · No public code yet</summary>
+
+At USC, I develop unsupervised and model-based methods to segment perivascular spaces. In earlier work, I paired FreeSurfer and FSL preprocessing with 3D convolutional networks and generative adversarial networks in PyTorch to synthesize PET images from multi-site MRI. [Research experience (PDF)](https://fardinsamadikh.github.io/assets/resume/Fardin_Samadi_Khoshe_Mehr_Industry_Resume.pdf)
+
+</details>
